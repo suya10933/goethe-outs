@@ -1,0 +1,45 @@
+[INFO] 00:00:00 - seed: 1797824161
+[WARN] 00:00:00 - : 2 ch detected. using first channel.
+[INFO] 00:00:00 - dataset_open: seg 5760000 = train 5184000 + valid 576000, split at 82944000 / 92160000
+[INFO] 00:00:59 - ep 1 train 0.13856 valid 0.03262 lr 6.0e-04 |g|max  27.09
+[INFO] 00:01:49 - ep 2 train 0.02111 valid 0.01457 lr 6.0e-04 |g|max   4.30
+[INFO] 00:02:39 - ep 3 train 0.01187 valid 0.00970 lr 6.0e-04 |g|max   4.77
+[INFO] 00:03:29 - ep 4 train 0.00867 valid 0.00710 lr 6.0e-04 |g|max   3.08
+[INFO] 00:04:19 - ep 5 train 0.00683 valid 0.00578 lr 6.0e-04 |g|max   2.50
+[INFO] 00:05:09 - ep 6 train 0.00561 valid 0.00482 lr 6.0e-04 |g|max   4.39
+[INFO] 00:06:00 - ep 7 train 0.00480 valid 0.00393 lr 6.0e-04 |g|max   2.40
+[INFO] 00:06:50 - ep 8 train 0.00411 valid 0.00358 lr 6.0e-04 |g|max   2.73
+[INFO] 00:07:40 - ep 9 train 0.00367 valid 0.00300 lr 6.0e-04 |g|max   1.88
+[INFO] 00:08:30 - ep 10 train 0.00342 valid 0.00287 lr 6.0e-04 |g|max   5.04
+[INFO] 00:09:20 - ep 11 train 0.00302 valid 0.00261 lr 6.0e-04 |g|max   4.64
+[INFO] 00:10:09 - ep 12 train 0.00276 valid 0.00251 lr 6.0e-04 |g|max   2.97
+[INFO] 00:10:59 - ep 13 train 0.00269 valid 0.00236 lr 6.0e-04 |g|max   2.95
+[INFO] 00:11:49 - ep 14 train 0.00238 valid 0.00240 lr 6.0e-04 |g|max   2.62
+[INFO] 00:12:38 - ep 15 train 0.00226 valid 0.00234 lr 6.0e-04 |g|max   5.09
+[INFO] 00:13:29 - ep 16 train 0.00210 valid 0.00273 lr 6.0e-04 |g|max   4.90
+[INFO] 00:14:19 - ep 17 train 0.00198 valid 0.00234 lr 6.0e-04 |g|max   2.65
+[INFO] 00:15:09 - ep 18 train 0.00187 valid 0.00192 lr 6.0e-04 |g|max   2.34
+[INFO] 00:15:58 - ep 19 train 0.00179 valid 0.00254 lr 6.0e-04 |g|max   2.48
+[INFO] 00:16:48 - ep 20 train 0.00167 valid 0.00154 lr 6.0e-04 |g|max   2.14
+[INFO] 00:17:37 - ep 21 train 0.00161 valid 0.00150 lr 6.0e-04 |g|max   3.01
+[INFO] 00:18:27 - ep 22 train 0.00158 valid 0.00154 lr 6.0e-04 |g|max   3.30
+[INFO] 00:19:19 - ep 23 train 0.00150 valid 0.00202 lr 6.0e-04 |g|max   3.34
+[INFO] 00:20:08 - ep 24 train 0.00146 valid 0.00133 lr 6.0e-04 |g|max   2.25
+[INFO] 00:20:58 - ep 25 train 0.00135 valid 0.00120 lr 6.0e-04 |g|max   3.26
+[INFO] 00:21:48 - ep 26 train 0.00134 valid 0.00138 lr 6.0e-04 |g|max   2.54
+[INFO] 00:22:37 - ep 27 train 0.00125 valid 0.00131 lr 6.0e-04 |g|max   2.08
+[INFO] 00:23:27 - ep 28 train 0.00122 valid 0.00153 lr 6.0e-04 |g|max   2.12
+[INFO] 00:24:16 - ep 29 train 0.00117 valid 0.00111 lr 6.0e-04 |g|max   2.48
+[INFO] 00:25:06 - ep 30 train 0.00115 valid 0.00130 lr 6.0e-04 |g|max   1.96
+[INFO] 00:25:56 - ep 31 train 0.00104 valid 0.00117 lr 6.0e-04 |g|max   2.25
+[INFO] 00:26:48 - ep 32 train 0.00103 valid 0.00119 lr 6.0e-04 |g|max   2.26
+[INFO] 00:27:39 - ep 33 train 0.00101 valid 0.00153 lr 6.0e-04 |g|max   1.62
+[INFO] 00:28:30 - ep 34 train 0.00099 valid 0.00113 lr 3.0e-04 |g|max   2.47
+[INFO] 00:29:19 - ep 35 train 0.00069 valid 0.00072 lr 3.0e-04 |g|max   0.75
+[INFO] 00:30:11 - ep 36 train 0.00071 valid 0.00066 lr 3.0e-04 |g|max   0.90
+[INFO] 00:31:04 - ep 37 train 0.00069 valid 0.00064 lr 3.0e-04 |g|max   1.26
+[INFO] 00:31:54 - ep 38 train 0.00068 valid 0.00066 lr 3.0e-04 |g|max   1.38
+[INFO] 00:32:43 - ep 39 train 0.00066 valid 0.00064 lr 3.0e-04 |g|max   1.38
+[INFO] 00:33:33 - ep 40 train 0.00065 valid 0.00060 lr 3.0e-04 |g|max   0.88
+[INFO] 00:33:33 - best: 0.000604
+[INFO] 00:33:33 - exported faust to
