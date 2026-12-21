@@ -1,0 +1,17 @@
+[INFO] 00:00:00 - seed: 1797828582
+[WARN] 00:00:01 - : 2 ch detected. using first channel.
+[INFO] 00:00:01 - dataset_open: seg 5760000 = train 5184000 + valid 576000, split at 82944000 / 92160000
+[INFO] 00:02:49 - ep 1 train 0.03643 valid 0.00151 lr 1.0e-03 |g|max   6.88
+[INFO] 00:05:28 - ep 2 train 0.00074 valid 0.00213 lr 1.0e-03 |g|max   0.42
+[INFO] 00:08:06 - ep 3 train 0.00063 valid 0.00059 lr 1.0e-03 |g|max   0.45
+[INFO] 00:10:45 - ep 4 train 0.00046 valid 0.00087 lr 1.0e-03 |g|max   0.32
+[INFO] 00:13:24 - ep 5 train 0.00047 valid 0.00076 lr 5.0e-04 |g|max   0.31
+[INFO] 00:16:02 - ep 6 train 0.00008 valid 0.00007 lr 5.0e-04 |g|max   0.15
+[INFO] 00:18:41 - ep 7 train 0.00016 valid 0.00068 lr 5.0e-04 |g|max   0.21
+[INFO] 00:21:19 - ep 8 train 0.00013 valid 0.00026 lr 2.5e-04 |g|max   0.17
+[INFO] 00:23:57 - ep 9 train 0.00004 valid 0.00004 lr 2.5e-04 |g|max   0.13
+[INFO] 00:26:36 - ep 10 train 0.00007 valid 0.00003 lr 2.5e-04 |g|max   0.14
+[INFO] 00:29:14 - ep 11 train 0.00005 valid 0.00006 lr 2.5e-04 |g|max   0.10
+[INFO] 00:31:52 - ep 12 train 0.00005 valid 0.00007 lr 1.3e-04 |g|max   0.14
+[INFO] 00:31:52 - best: 0.000031
+[INFO] 00:31:52 - exported faust to
