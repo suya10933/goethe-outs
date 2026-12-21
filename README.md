@@ -1,4 +1,4 @@
-(goethe)[https://github.com/suya10933/goethe] tests.
+[goethe](https://github.com/suya10933/goethe) tests.
 
 ## License
 - '*.dsp', 'config.h', 'log': [MIT-0](LICENSE)
